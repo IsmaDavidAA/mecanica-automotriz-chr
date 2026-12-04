@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mecánica Automotriz CHR, en Cochabamba</title>
-  <meta name="description" content="Mecánica Automotriz CHR, taller mecánico en Av. América y Av. Jaime Mendoza, Cochabamba. Teléfono 71743003.">
+  <meta name="description" content="Mecánica Automotriz CHR, taller de noche en la avenida América y Jaime Mendoza. Teléfono 71743003.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Mecánica Automotriz CHR">
-  <meta property="og:description" content="Taller mecánico en Av. América y Av. Jaime Mendoza, Cochabamba. Teléfono 71743003.">
+  <meta property="og:description" content="Taller que cruza la medianoche, en la avenida América y Jaime Mendoza.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
   <meta property="og:image" content="https://ismadavidaa.github.io/mecanica-automotriz-chr/assets/elevador.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -23,17 +23,8 @@
     "description": "Taller mecánico.",
     "telephone": "+59171743003",
     "image": "https://ismadavidaa.github.io/mecanica-automotriz-chr/assets/elevador.jpg",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. América y, Av. Jaime Mendoza y",
-      "addressLocality": "Cochabamba",
-      "addressCountry": "BO"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -17.3722554,
-      "longitude": -66.168891
-    },
+    "address": { "@type": "PostalAddress", "streetAddress": "Av. América y, Av. Jaime Mendoza y", "addressLocality": "Cochabamba", "addressCountry": "BO" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -17.3722554, "longitude": -66.168891 },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "00:00", "closes": "05:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "00:00", "closes": "23:59" },
@@ -43,11 +34,7 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "00:00", "closes": "06:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "23:59" }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.4",
-      "reviewCount": "16"
-    }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "16" }
   }
   </script>
 </head>
@@ -56,65 +43,56 @@
     <a class="brand" href="#inicio">CHR</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu">
+      <a href="#noche">Noche</a>
       <a href="#horario">Horario</a>
       <a href="#donde">Dónde</a>
       <a class="btn" href="tel:+59171743003">Llamar</a>
     </nav>
   </header>
-
   <main>
     <section class="hero" id="inicio">
       <img class="banner" src="assets/letrero.jpg" width="1220" height="370" alt="Letrero de Mecánica Automotriz CHR">
-      <div class="hero-grid">
-        <img src="assets/elevador.jpg" width="1020" height="660" alt="Auto sobre el elevador rojo de Mecánica Automotriz CHR">
-        <div class="hero-copy">
-          <p class="role">Taller mecánico</p>
-          <h1>Mecánica Automotriz CHR</h1>
-          <p class="score">4,4 sobre 16 reseñas.</p>
-          <p class="status" data-status>Consultando el horario…</p>
-          <a class="btn" href="tel:+59171743003">Llamar al 71743003</a>
-          <ol class="hours" id="horario">
-            <li data-day="0">
-              <span>Domingo</span>
-              <strong>00:00 – 05:00</strong>
-            </li>
-            <li data-day="1">
-              <span>Lunes</span>
-              <strong>24 horas</strong>
-            </li>
-            <li data-day="2">
-              <span>Martes</span>
-              <strong>08:00 – 00:00</strong>
-            </li>
-            <li data-days="3,4,5">
-              <span>Miércoles a viernes</span>
-              <strong>00:00 – 06:00<br>08:00 – 00:00</strong>
-            </li>
-            <li data-day="6">
-              <span>Sábado</span>
-              <strong>00:00 – 06:00<br>08:30 – 00:00</strong>
-            </li>
-          </ol>
-        </div>
+      <div class="hero-copy">
+        <p class="role">Taller mecánico</p>
+        <h1>Sigue abierto después de medianoche.</h1>
+        <p class="status" data-status>Consultando el horario…</p>
+        <p>4,4 sobre 16 reseñas. Avenida América, esquina Jaime Mendoza. El lunes es jornada de 24 horas.</p>
+        <a class="btn" href="tel:+59171743003">Llamar al 71743003</a>
       </div>
     </section>
 
-    <section class="room">
-      <img src="assets/culata.jpg" width="900" height="675" alt="Culata de motor en el banco de Mecánica Automotriz CHR">
-      <div class="quotes">
-        <blockquote>
-          <p>En este taller no importa el modelo de veiculo aquí le consienten a tu adulado. Bien mecánica automotriz BEDDSA</p>
-          <p class="who">Jimmy Olguin Illanes</p>
-        </blockquote>
-        <blockquote>
-          <p>Pésima atención solo saben arreglar motor, las demás fallas no tienen ni idea, te piden que vayas a un especialista al menos deberían darte un diagnóstico, pero sus diagnósticos son totalmente desacertados y equivocados</p>
-          <p class="who">W. Jhonatan Barrientos Herrera</p>
-        </blockquote>
-        <blockquote>
-          <p>Atención increíble y personas muy comprometidas y con experiencia</p>
-          <p class="who">Aldrin Ronald Vargas Antezana</p>
-        </blockquote>
+    <section class="night" id="noche">
+      <img src="assets/elevador.jpg" width="1020" height="660" alt="Auto sobre el elevador rojo de Mecánica Automotriz CHR">
+      <div>
+        <h2>Lo que entra al elevador</h2>
+        <p>Precios de muestra. El diagnóstico se confirma antes de desarmar.</p>
+        <ol class="fees">
+          <li><span>Alineado</span><b>Bs 120</b></li>
+          <li><span>Balanceo</span><b>Bs 80</b></li>
+          <li><span>Frenos, desde</span><b>Bs 200</b></li>
+          <li><span>Diagnóstico</span><b>Bs 70</b></li>
+        </ol>
       </div>
+    </section>
+
+    <section class="bench">
+      <img src="assets/culata.jpg" width="900" height="675" alt="Culata de motor en el banco de Mecánica Automotriz CHR">
+      <div>
+        <blockquote><p>En este taller no importa el modelo de veiculo aquí le consienten a tu adulado. Bien mecánica automotriz BEDDSA</p><p class="who">Jimmy Olguin Illanes</p></blockquote>
+        <blockquote><p>Pésima atención solo saben arreglar motor, las demás fallas no tienen ni idea, te piden que vayas a un especialista al menos deberían darte un diagnóstico, pero sus diagnósticos son totalmente desacertados y equivocados</p><p class="who">W. Jhonatan Barrientos Herrera</p></blockquote>
+        <blockquote><p>Atención increíble y personas muy comprometidas y con experiencia</p><p class="who">Aldrin Ronald Vargas Antezana</p></blockquote>
+      </div>
+    </section>
+
+    <section class="day" id="horario">
+      <h2>La noche entra en el horario</h2>
+      <ol class="hours">
+        <li data-day="0"><span>Domingo</span><strong>00:00 – 05:00</strong></li>
+        <li data-day="1"><span>Lunes</span><strong>24 horas</strong></li>
+        <li data-day="2"><span>Martes</span><strong>08:00 – 00:00</strong></li>
+        <li data-days="3,4,5"><span>Miércoles a viernes</span><strong>00:00 – 06:00<br>08:00 – 00:00</strong></li>
+        <li data-day="6"><span>Sábado</span><strong>00:00 – 06:00<br>08:30 – 00:00</strong></li>
+      </ol>
     </section>
 
     <section class="where" id="donde">
@@ -128,12 +106,10 @@
       <iframe title="Mapa de Mecánica Automotriz CHR" src="https://maps.google.com/maps?q=-17.3722554,-66.168891&amp;z=17&amp;output=embed" loading="lazy"></iframe>
     </section>
   </main>
-
   <footer>
     <p>Mecánica Automotriz CHR, Av. América y, Av. Jaime Mendoza y, Cochabamba</p>
-    <p>Texto, horario y fotos de la ficha pública de Google.</p>
+    <p>Horario, teléfono, dirección, reseñas y fotos salen de la ficha de Google. Los precios son una muestra.</p>
   </footer>
-
   <a class="call-float" href="tel:+59171743003">Llamar</a>
   <script src="script.js"></script>
 </body>
